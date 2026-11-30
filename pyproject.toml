@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rocm-gnn-fraud"
+version = "0.1.0"
+description = "Scalable Graph Neural Network (GNN) Engine for Financial Fraud & Anti-Money Laundering on AMD Instinct"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = ["torch>=2.0.0", "numpy>=1.24.0"]

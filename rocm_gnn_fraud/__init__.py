@@ -1,0 +1,1 @@
+"""ROCm-GNN-Fraud: Multi-Hop Transaction Graph Neural Network Engine\nEngineered for AMD ROCm & PyTorch HIP\n"""\n__version__ = "0.1.0"\n
